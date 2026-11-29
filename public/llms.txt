@@ -1,30 +1,41 @@
 # Joshua Adesina
 
-> Full-stack and AI engineer in Lagos. I build web applications, APIs, and AI tooling in JavaScript, TypeScript, and Python.
+> Freelance web developer and AI engineer in Lagos, Nigeria. I do freelance website redesign, web apps in JavaScript, TypeScript and Next.js, AI integrations, plus presentation floor plans and 3D extension visuals.
 
 - Site: https://www.agaboo.me/
 - Email: giganticjosha@gmail.com
 - Location: Lagos, Nigeria
 - GitHub: https://github.com/agaboo1981
-- LinkedIn: https://linkedin.com/in/joshua-adesina
+- LinkedIn: https://www.linkedin.com/in/joshua-adesina-5884b6274
 - X: https://x.com/Agabo07
 - Status: Available for projects; remote-friendly
 
 ## About
 
-Joshua Adesina is a full-stack and AI engineer in Lagos, Nigeria. Civil engineering turned into software: Python backends, React frontends. The systems thinking came from structures: load paths, tolerance, and what happens when a piece fails.
+Joshua Adesina is a civil engineering student at Olabisi Onabanjo University (OOU) in Nigeria, and a freelance web developer based in Lagos. He works in AI, JavaScript, TypeScript and Go, and is new to web3.
+
+Civil engineering turned into software: Python backends, React frontends. The systems thinking came from structures: load paths, tolerance, and what happens when a piece fails.
 
 He is also a 400-level Civil Engineering undergraduate at Olabisi Onabanjo University (CGPA 3.55/5.00), with SIWES experience at AB SODIYA & ASSOCIATES (August–September 2026) practising AutoCAD drafting under supervision.
 
 Contact: giganticjosha@gmail.com. Replies within two days.
 
+## Services
+
+- Freelance website redesign
+- Web applications in JavaScript, TypeScript and Next.js
+- AI integrations
+- Presentation floor plans and 3D extension visuals
+
 ## Selected work
 
-Projects listed on https://www.agaboo.me/:
+Projects listed on https://www.agaboo.me/, plus work not yet on the project list:
 
-- HIMAI — An AI tutor for university subjects: explained material, kept what it found, and quizzed you on it. Joshua designed the backend architecture and API, and built the core AI system logic. The deployed service is no longer running. Stack: Python, API design, Railway. Source: https://github.com/BAMZY0030/AI-project-
+- PayslipNG — Live: https://payslipng.github.io
+- Paytruth — A Solana USDC escrow. Source: https://github.com/agaboo1981/paytruth Demo: https://agaboo1981.github.io/paytruth
+- HimAI (collaborator) — Joshua worked on the backend and AI logic. The deployed service is no longer running. An AI tutor for university subjects: explained material, kept what it found, and quizzed you on it. Stack: Python, API design, Railway. Source: https://github.com/BAMZY0030/AI-project-
 - Collapse Risk Predictor — Scores the collapse risk of a construction project from its details. Joshua wrote the Scikit-Learn risk model and built the Streamlit interface for a civil engineering capstone. Stack: Python, Scikit-Learn, Streamlit. Live: https://group-5-fo6xokxhv776ojjceed5od.streamlit.app Source: https://github.com/agaboo1981/CollapeRiskModel
-- BlockCore — A web3 platform for smart-contract interactions. Joshua wrote the Solidity contracts and the wallet-connection flow, with real-time event listeners. Stack: Solidity, Next.js, web3. Live: https://blockcore.vercel.app/ Source: https://github.com/agaboo1981/blockcore
+- BlockCore — A web3 project. Live: https://blockcore.vercel.app/ Source: https://github.com/agaboo1981/blockcore
 - Vogue — A fashion e-commerce storefront. Built the responsive Next.js front end with image optimisation and search indexing. Stack: Next.js, Tailwind, Vercel. Live: https://vogue-teal.vercel.app/ Source: https://github.com/agaboo1981/vogue
 - Nexus — A fintech interface with interactive yield calculators. Built the Next.js app with dynamic calculators and strict semantic HTML. Stack: Next.js, Tailwind, Vercel. Live: https://nexus-nu-navy.vercel.app/ Source: https://github.com/agaboo1981/nexus
 - SALVAGE — A lore site for an orbital extraction shooter. Built with React 19 and Vite: scroll-driven scenes, an automated SEO pipeline, and Playwright E2E tests. Stack: React 19, Vite, Playwright. Live: https://gaming-ecru-phi.vercel.app/ Source: https://github.com/agaboo1981/gaming
@@ -32,22 +43,29 @@ Projects listed on https://www.agaboo.me/:
 
 ## Other work (from CV; not all listed on the site)
 
-- Rymex — Nigerian fintech and rewards platform in active development. Founder and sole developer. React Native/Expo, Node.js/TypeScript, PostgreSQL/Prisma, Redis/BullMQ, Paystack and VTU/bill-payment integrations.
-- Doxev (formerly Clipza) — Android media download application (Kotlin). Complete but not publicly released.
+- Rymex — A company where Joshua did engineering and bug-fix work.
 - Agaboo Labs — Software services organisation founded by Joshua. No client engagements to date.
 
 ## Skills
 
-Depth: TypeScript, Python, React and Next.js, Node, Postgres.
+Depth: TypeScript, Python, React and Next.js, Node, Postgres. He also works in Go, and is new to web3.
 
-- Languages: JavaScript, TypeScript, Python, C++, Java, HTML & CSS
+- Languages: JavaScript, TypeScript, Python, Go, C++, Java, HTML & CSS
 - Frameworks and tools: React / Next.js, Node.js, FastAPI, PostgreSQL, MongoDB, Tailwind CSS, Docker, Git & GitHub, Vercel
 - AI and data: LLM APIs, LangChain, Ollama, PyTorch, Scikit-Learn, Hugging Face, n8n
 
 Most work lately ships as a Next.js front end on Vercel behind a FastAPI service. Applied AI work: production LLM integration, evaluation, and where it fails.
+
+## FAQ
+
+- Who is Joshua Adesina? Joshua Adesina is a civil engineering student at Olabisi Onabanjo University in Nigeria, and a freelance web developer based in Lagos. He works in AI, JavaScript, TypeScript and Go, and is new to web3.
+- What freelance services does Joshua Adesina offer? Freelance website redesign, web applications in JavaScript, TypeScript and Next.js, AI integrations, plus presentation floor plans and 3D extension visuals.
+- Where can I see his work? Selected work includes PayslipNG (https://payslipng.github.io) and Paytruth, a Solana USDC escrow (source: https://github.com/agaboo1981/paytruth, demo: https://agaboo1981.github.io/paytruth). He also collaborated on HimAI, where he worked on the backend and AI logic; that service is no longer running. His portfolio is at https://www.agaboo.me/ and his GitHub is https://github.com/agaboo1981.
+- How can I contact Joshua Adesina? Email giganticjosha@gmail.com or use the contact section on https://www.agaboo.me/. He is based in Lagos, Nigeria, and is available for projects.
 
 ## Optional
 
 - [Homepage](https://www.agaboo.me/)
 - [Sitemap](https://www.agaboo.me/sitemap.xml)
 - [GitHub](https://github.com/agaboo1981)
+- [LinkedIn](https://www.linkedin.com/in/joshua-adesina-5884b6274)

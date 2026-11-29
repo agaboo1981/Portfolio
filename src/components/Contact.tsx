@@ -86,7 +86,7 @@ export default function Contact() {
             GitHub ↗
           </a>
           <a
-            href="https://linkedin.com/in/joshua-adesina"
+            href="https://www.linkedin.com/in/joshua-adesina-5884b6274"
             target="_blank"
             rel="noopener noreferrer"
             className="inline-flex min-h-[44px] items-center transition-colors duration-200 hover:text-inverse-text"
