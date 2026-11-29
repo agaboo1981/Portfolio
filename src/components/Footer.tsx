@@ -14,6 +14,7 @@ const COLUMNS: {
       { label: "Work", href: "#work" },
       { label: "About", href: "#about" },
       { label: "Skills", href: "#skills" },
+      { label: "FAQ", href: "#faq" },
       { label: "Contact", href: "#contact" },
     ],
   },
@@ -22,7 +23,7 @@ const COLUMNS: {
     items: [
       { label: "X / Twitter", href: "https://x.com/Agabo07", external: true },
       { label: "GitHub", href: "https://github.com/agaboo1981", external: true },
-      { label: "LinkedIn", href: "https://linkedin.com/in/joshua-adesina", external: true },
+      { label: "LinkedIn", href: "https://www.linkedin.com/in/joshua-adesina-5884b6274", external: true },
     ],
   },
   {

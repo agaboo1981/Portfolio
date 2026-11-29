@@ -13,6 +13,7 @@ const GROUPS: { name: string; summary: string; skills: Skill[] }[] = [
     skills: [
       { name: "JavaScript", desc: "The first language, still the fastest path from idea to working page." },
       { name: "TypeScript", desc: "Default choice for anything with more than one developer or one deploy." },
+      { name: "Go", desc: "One of the languages I work in, alongside JavaScript and TypeScript." },
       { name: "Python", desc: "Backends, ML pipelines, and automation scripts." },
       { name: "C++", desc: "From university coursework and the structural-mechanics side." },
       { name: "Java", desc: "Coursework and Android-era projects." },

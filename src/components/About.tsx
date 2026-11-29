@@ -37,6 +37,11 @@ export default function About() {
             The systems thinking came from structures: load paths, tolerance,
             and what happens when a piece fails.
           </p>
+          <p className="mt-8 max-w-[32em] text-[23px] leading-[1.3] tracking-[-0.01em] text-text md:text-[30px] lg:text-[32px] lg:leading-[1.28]">
+            I take freelance work: website redesign, web apps in JavaScript,
+            TypeScript and Next.js, and AI integrations. I also prepare
+            presentation floor plans and 3D extension visuals.
+          </p>
         </motion.div>
 
         {/* Facts rail */}

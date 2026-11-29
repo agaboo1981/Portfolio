@@ -38,9 +38,9 @@ const projects: Project[] = [
   },
   {
     title: "BlockCore",
-    what: "A web3 platform for smart-contract interactions.",
-    built: "Wrote the Solidity contracts and the wallet-connection flow, with real-time event listeners.",
-    stack: "Solidity · Next.js · web3",
+    what: "A web3 project.",
+    built: "A personal project. The live site and source are linked.",
+    stack: "web3",
     image: "/projects/blockcore.png",
     liveUrl: "https://blockcore.vercel.app/",
     githubUrl: "https://github.com/agaboo1981/blockcore",
