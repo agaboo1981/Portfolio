@@ -1,5 +1,7 @@
 "use client";
 
+import Link from "next/link";
+
 /**
  * Footer — the designed close on the inverse ground: four quiet columns, the
  * name running the full width once more, one legal line.
@@ -11,11 +13,12 @@ const COLUMNS: {
   {
     head: "Site",
     items: [
-      { label: "Work", href: "#work" },
-      { label: "About", href: "#about" },
-      { label: "Skills", href: "#skills" },
-      { label: "FAQ", href: "#faq" },
-      { label: "Contact", href: "#contact" },
+      { label: "Work", href: "/#work" },
+      { label: "About", href: "/#about" },
+      { label: "Skills", href: "/#skills" },
+      { label: "Pricing", href: "/ecommerce-redesign-pricing" },
+      { label: "FAQ", href: "/#faq" },
+      { label: "Contact", href: "/#contact" },
     ],
   },
   {
@@ -36,7 +39,7 @@ const COLUMNS: {
   {
     head: "Status",
     items: [
-      { label: "Available for projects", href: "#contact" },
+      { label: "Available for projects", href: "/#contact" },
       { label: "Remote-friendly", href: "" },
     ],
   },
@@ -53,15 +56,24 @@ export default function Footer() {
               {col.items.map((item) => (
                 <li key={item.label}>
                   {item.href ? (
-                    <a
-                      href={item.href}
-                      {...(item.external
-                        ? { target: "_blank", rel: "noopener noreferrer" }
-                        : {})}
-                      className="inline-flex min-h-[44px] items-center text-[14px] text-inverse-muted transition-colors duration-200 hover:text-inverse-text"
-                    >
-                      {item.label}
-                    </a>
+                    item.external || item.href.startsWith("mailto:") ? (
+                      <a
+                        href={item.href}
+                        {...(item.external
+                          ? { target: "_blank", rel: "noopener noreferrer" }
+                          : {})}
+                        className="inline-flex min-h-[44px] items-center text-[14px] text-inverse-muted transition-colors duration-200 hover:text-inverse-text"
+                      >
+                        {item.label}
+                      </a>
+                    ) : (
+                      <Link
+                        href={item.href}
+                        className="inline-flex min-h-[44px] items-center text-[14px] text-inverse-muted transition-colors duration-200 hover:text-inverse-text"
+                      >
+                        {item.label}
+                      </Link>
+                    )
                   ) : (
                     <span className="inline-flex min-h-[44px] items-center text-[14px] text-inverse-muted">
                       {item.label}
